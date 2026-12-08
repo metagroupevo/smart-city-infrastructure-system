@@ -1,4 +1,10 @@
 #include "modules.h"
+#include "algorithms.h"
+#include "roads.h"
+#include "facilities.h"
+#include "emergency.h"
+#include "utilities.h"
+#include "requests.h"
 #include "input.h"
 #include <iostream>
 
